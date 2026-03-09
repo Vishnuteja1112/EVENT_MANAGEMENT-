@@ -1,0 +1,168 @@
+{
+  "events": [
+    {
+      "id": "b896",
+      "title": "Python Internship ",
+      "description": "A Python Internship involves developing, testing, and maintaining Python-based applications, scripts, and automation tools while collaborating with engineering teams.",
+      "date": "2026-04-04",
+      "location": "Hyderabad",
+      "capacity": 30,
+      "availableSeats": 17
+    },
+    {
+      "id": "f8cd",
+      "title": "Java Workshop",
+      "description": "ENHANCE JAVA SKILLS",
+      "date": "2026-04-02",
+      "location": "Hyderabad",
+      "capacity": 50,
+      "availableSeats": 42
+    }
+  ],
+  "registrations": [
+    {
+      "id": "2be1",
+      "eventId": 1,
+      "registeredAt": "2026-03-05T10:36:20.319Z"
+    },
+    {
+      "id": "66bd",
+      "eventId": 1,
+      "registeredAt": "2026-03-05T10:40:19.711Z"
+    },
+    {
+      "id": "dddc",
+      "eventId": 1,
+      "registeredAt": "2026-03-05T10:41:04.234Z"
+    },
+    {
+      "id": "6a76",
+      "eventId": 6410,
+      "registeredAt": "2026-03-05T10:54:12.785Z"
+    },
+    {
+      "id": "f8db",
+      "eventId": 1,
+      "registeredAt": "2026-03-05T10:57:31.410Z"
+    },
+    {
+      "id": "ac6e",
+      "eventId": 6410,
+      "registeredAt": "2026-03-05T10:57:34.145Z"
+    },
+    {
+      "id": "a22c",
+      "eventId": 1,
+      "registeredAt": "2026-03-05T10:59:02.981Z"
+    },
+    {
+      "id": "68e8",
+      "eventId": "b896",
+      "registeredAt": "2026-03-05T16:22:31.816Z"
+    },
+    {
+      "id": "b17d",
+      "eventId": "f8cd",
+      "registeredAt": "2026-03-05T16:22:42.283Z"
+    },
+    {
+      "id": "f62f",
+      "eventId": "b896",
+      "registeredAt": "2026-03-05T16:24:19.198Z"
+    },
+    {
+      "id": "0e8b",
+      "eventId": "b896",
+      "registeredAt": "2026-03-05T16:28:15.632Z"
+    },
+    {
+      "id": "7138",
+      "eventId": "b896",
+      "registeredAt": "2026-03-05T16:31:15.271Z"
+    },
+    {
+      "id": "37bf",
+      "eventId": "b896",
+      "registeredAt": "2026-03-05T16:37:50.551Z"
+    },
+    {
+      "id": "f981",
+      "eventId": "f8cd",
+      "registeredAt": "2026-03-05T16:37:53.514Z"
+    },
+    {
+      "id": "1a6a",
+      "eventId": "b896",
+      "registeredAt": "2026-03-07T10:05:02.107Z"
+    },
+    {
+      "id": "7f99",
+      "eventId": "b896",
+      "registeredAt": "2026-03-07T10:05:23.227Z"
+    },
+    {
+      "id": "7bba",
+      "eventId": "b896",
+      "registeredAt": "2026-03-07T10:08:57.134Z"
+    },
+    {
+      "id": "ae15",
+      "eventId": "b896",
+      "registeredAt": "2026-03-07T10:19:06.659Z"
+    },
+    {
+      "id": "d6f9",
+      "eventId": "f8cd",
+      "registeredAt": "2026-03-07T10:19:13.595Z"
+    },
+    {
+      "id": "62a9",
+      "eventId": "f8cd",
+      "registeredAt": "2026-03-07T10:19:50.879Z"
+    },
+    {
+      "id": "7540",
+      "eventId": "b896",
+      "registeredAt": "2026-03-07T10:21:10.261Z"
+    },
+    {
+      "id": "4e7e",
+      "eventId": "b896",
+      "registeredAt": "2026-03-07T10:23:17.892Z"
+    },
+    {
+      "id": "0d77",
+      "eventId": "f8cd",
+      "registeredAt": "2026-03-07T10:24:13.652Z"
+    },
+    {
+      "id": "4a52",
+      "eventId": "b896",
+      "participantName": "Teja",
+      "email": "dappellavishnuteja@gmail.com",
+      "phone": "9347439255"
+    },
+    {
+      "id": "0f10",
+      "eventId": "f8cd",
+      "participantName": "Teja",
+      "email": "dappellavishnuteja@gmail.com",
+      "phone": "9347439255"
+    },
+    {
+      "id": "2f26",
+      "eventId": "f8cd",
+      "participantName": "Vishnu",
+      "email": "jhdcbx@gmail.com",
+      "phone": "23876604,23822484,23829881,23829882"
+    },
+    {
+      "id": "cc78",
+      "eventId": "f8cd",
+      "participantName": "lucky",
+      "email": "tejavishnu122003@gmail.com",
+      "phone": "+919347439255"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
